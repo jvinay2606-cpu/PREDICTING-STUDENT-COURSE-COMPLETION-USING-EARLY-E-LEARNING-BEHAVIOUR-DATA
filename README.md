@@ -1,0 +1,2 @@
+# PREDICTING-STUDENT-COURSE-COMPLETION-USING-EARLY-E-LEARNING-BEHAVIOUR-DATA
+A machine learning-based framework for predicting student course completion using early e-learning data from OULAD. Compares Logistic Regression, Random Forest, Histogram Gradient Boosting and MLP across Week 2 and Week 4, incorporating feature importance, demographic fairness analysis and an early-warning system for targeted student support.
